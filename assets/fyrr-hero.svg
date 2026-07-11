@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1983 793" font-family="'Bricolage Grotesque','Sora','Arial Black',Arial,sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="55%" r="65%">
+      <stop offset="0%" stop-color="#74F994" stop-opacity=".22"/>
+      <stop offset="45%" stop-color="#1E5C33" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#060A07" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9FDD8"/>
+      <stop offset="45%" stop-color="#74F994"/>
+      <stop offset="100%" stop-color="#2FA45E"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#74F994" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#74F994" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#74F994" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1983" height="793" fill="#060A07"/>
+  <rect width="1983" height="793" fill="url(#glow)"/>
+
+  <!-- oversized ghost monogram, right side -->
+  <text x="1730" y="620" font-size="720" font-weight="800" fill="none" stroke="#74F994" stroke-opacity=".1" stroke-width="3" text-anchor="middle">F</text>
+  <text x="1730" y="620" font-size="720" font-weight="800" fill="#74F994" fill-opacity=".04" text-anchor="middle">F</text>
+
+  <!-- ember particles -->
+  <g fill="#74F994">
+    <circle cx="330" cy="620" r="3" fill-opacity=".5"/>
+    <circle cx="510" cy="160" r="2" fill-opacity=".35"/>
+    <circle cx="1210" cy="130" r="2.5" fill-opacity=".4"/>
+    <circle cx="1450" cy="660" r="3" fill-opacity=".3"/>
+    <circle cx="240" cy="300" r="2" fill-opacity=".3"/>
+    <circle cx="1660" cy="240" r="2" fill-opacity=".45"/>
+    <circle cx="900" cy="700" r="2" fill-opacity=".3"/>
+    <circle cx="1090" cy="90" r="1.5" fill-opacity=".5"/>
+  </g>
+
+  <!-- halo behind the wordmark -->
+  <ellipse cx="991" cy="420" rx="520" ry="180" fill="#74F994" fill-opacity=".1" filter="url(#soft)"/>
+
+  <!-- wordmark -->
+  <text x="991" y="300" font-size="34" font-weight="600" letter-spacing="22" fill="#DFFCE7" text-anchor="middle">WELCOME TO</text>
+  <line x1="791" y1="285" x2="601" y2="285" stroke="url(#edge)" stroke-width="2"/>
+  <line x1="1191" y1="285" x2="1381" y2="285" stroke="url(#edge)" stroke-width="2"/>
+  <text x="991" y="490" font-size="210" font-weight="800" letter-spacing="8" fill="url(#name)" text-anchor="middle">FYRR&#8217;S</text>
+  <text x="991" y="590" font-size="52" font-weight="600" letter-spacing="46" fill="#BDF7CD" text-anchor="middle">STORE</text>
+  <line x1="691" y1="640" x2="1291" y2="640" stroke="url(#edge)" stroke-width="2"/>
+
+  <!-- bottom fade into page background -->
+  <rect y="653" width="1983" height="140" fill="#0A0A0A" fill-opacity="0"/>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#060A07" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#0A0A0A" stop-opacity="1"/>
+  </linearGradient>
+  <rect y="633" width="1983" height="160" fill="url(#fade)"/>
+</svg>

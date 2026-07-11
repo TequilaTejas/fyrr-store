@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Horcus's Store: Gift Cards & Game Top-Ups, Instant & Discounted</title>
+<title>Fyrr's Store: Gift Cards & Game Top-Ups, Instant & Discounted</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
     --bg:#0A0A0A; --surface:#17191C; --surface2:#1F2228;
     --ink:#FFFFFF; --mut:#8F97A3; --line:#272A30; --fill:#1F2228;
     /* ===== CREATOR THEME — change these to reskin per creator ===== */
-    --brand:#E6A93C; --brand-2:#F5CD79; --brand-50:#2A2210; --brand-rgb:230,169,60;
+    --brand:#74F994; --brand-2:#A9FBBF; --brand-50:#102A18; --brand-rgb:116,249,148;
     --success:#42B347; --warn:#EEA82F; --danger:#E5484D;
     --radius:4px; --gap:16px; --maxw:1100px;
     --ease-out:cubic-bezier(0.23,1,0.32,1);
@@ -122,7 +122,7 @@
   .cart{position:relative; width:34px; height:34px; border-radius:4px; border:1px solid var(--line); background:var(--surface2); display:flex; align-items:center; justify-content:center; color:var(--ink-2); cursor:pointer; flex:0 0 auto; transition:border-color .15s var(--ease-out), color .15s var(--ease-out);}
   .cart:hover{border-color:var(--line-2); color:#fff;}
   .cart svg{width:18px; height:18px;}
-  .cart-badge{position:absolute; top:-6px; right:-6px; min-width:17px; height:17px; padding:0 4px; border-radius:4px; background:var(--brand); color:#fff; font-size:10px; font-weight:700; display:flex; align-items:center; justify-content:center; border:2px solid var(--bg);}
+  .cart-badge{position:absolute; top:-6px; right:-6px; min-width:17px; height:17px; padding:0 4px; border-radius:4px; background:var(--brand); color:#0A1F10; font-size:10px; font-weight:700; display:flex; align-items:center; justify-content:center; border:2px solid var(--bg);}
   /* responsive header: stack search, trim chrome */
   @media(max-width:820px){
     .site-nav-in{flex-wrap:wrap; gap:10px 12px; padding:10px 12px;}
@@ -169,7 +169,7 @@
 
   .field{border:1px solid var(--line); background:var(--surface2); border-radius:4px; height:40px; display:flex; align-items:center; padding:0 12px; color:var(--mut); font-size:13px; transition:border-color .15s var(--ease-out);}
   @media(hover:hover){ .field:hover{border-color:var(--line-2);} }
-  .btn{border:1px solid var(--brand); background:var(--brand); color:#1a1308; text-align:center; padding:11px 14px; font-size:13px; font-weight:600; border-radius:var(--radius); cursor:pointer; transition:filter .15s, transform .05s;}
+  .btn{border:1px solid var(--brand); background:var(--brand); color:#0A1F10; text-align:center; padding:11px 14px; font-size:13px; font-weight:600; border-radius:var(--radius); cursor:pointer; transition:filter .15s, transform .05s;}
   .btn:hover{filter:brightness(1.1);}
   .btn:active{transform:translateY(1px);}
   .btn.ghost{background:var(--surface2); color:var(--ink); border:1px solid var(--line); border-radius:var(--radius);}
@@ -395,7 +395,7 @@
   .vp.on::before{content:""; position:absolute; top:0; left:0; right:0; height:2px; background:var(--brand);}
   .vp .amt{font-weight:800; font-size:15px; letter-spacing:-.01em; color:#fff;}
   .vp .pr{font-size:12px; color:var(--mut); margin-top:3px; font-variant-numeric:tabular-nums;}
-  .vp .tag{position:absolute; top:-9px; right:8px; font-size:9px; letter-spacing:.5px; text-transform:uppercase; background:var(--brand); color:#fff; padding:2px 7px; border-radius:4px;}
+  .vp .tag{position:absolute; top:-9px; right:8px; font-size:9px; letter-spacing:.5px; text-transform:uppercase; background:var(--brand); color:#0A1F10; padding:2px 7px; border-radius:4px;}
   .vp-qty{display:flex; align-items:center; justify-content:space-between; margin-top:11px; border:1px solid rgba(var(--brand-rgb),.4); border-radius:3px; overflow:hidden;}
   .vp-qty .q-btn{flex:0 0 32px; text-align:center; padding:7px 0; font-size:15px; font-weight:600; color:#f3e0b8; background:rgba(var(--brand-rgb),.12); cursor:pointer; user-select:none; transition:background-color .12s var(--ease-out);}
   .vp-qty .q-btn:hover{background:rgba(var(--brand-rgb),.28); color:#fff;}
@@ -420,7 +420,7 @@
   .pc-delivery{position:absolute; top:14px; left:60px; z-index:2; display:inline-flex; align-items:center; gap:4px; font-size:11px; font-weight:600; color:#fff; background:rgba(0,0,0,.34); border:1px solid rgba(255,255,255,.18); backdrop-filter:blur(6px); padding:4px 9px; border-radius:4px;}
   .pc-tag{position:absolute; top:14px; left:14px; z-index:3; font-size:10px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; padding:4px 9px; border-radius:3px;}
   .pc-tag-best{background:#f5c451; color:#241a02; box-shadow:0 4px 16px rgba(245,196,81,.45);}
-  .pc-tag-hot{background:var(--brand); color:#fff; box-shadow:0 4px 16px rgba(var(--brand-rgb),.45);}
+  .pc-tag-hot{background:var(--brand); color:#0A1F10; box-shadow:0 4px 16px rgba(var(--brand-rgb),.45);}
   .pc-inst{color:#f0d089; font-weight:600;}
   .pc-glyph{position:absolute; right:-12px; bottom:-14px; z-index:0; width:130px; height:130px; object-fit:contain; pointer-events:none; user-select:none;
     opacity:.2; filter:brightness(0) invert(1) drop-shadow(0 0 26px rgba(255,255,255,.25)); transition:transform .4s var(--ease-out), opacity .3s var(--ease-out);}
@@ -456,7 +456,7 @@
   .pc-price-main .strike{font-size:12px; color:var(--mut); text-decoration:line-through;}
   .pc-price .save{align-self:flex-start; margin-top:6px; font-size:11px; font-weight:700; color:#7fe0a6; background:rgba(66,179,71,.14); border:1px solid rgba(66,179,71,.4); padding:2px 8px; border-radius:4px;}
   .pc-view{border:1px solid rgba(var(--brand-rgb),.55); background:rgba(var(--brand-rgb),.16); color:#ede9fe; padding:11px 16px; font-size:13px; font-weight:700; border-radius:4px; white-space:nowrap; display:flex; align-items:center; gap:6px; transition:background-color .16s var(--ease-out), color .16s var(--ease-out), box-shadow .16s var(--ease-out);}
-  @media(hover:hover){ .pcard:hover .pc-view{background:var(--brand); color:#fff; border-color:var(--brand); box-shadow:0 6px 18px rgba(var(--brand-rgb),.4);} }
+  @media(hover:hover){ .pcard:hover .pc-view{background:var(--brand); color:#0A1F10; border-color:var(--brand); box-shadow:0 6px 18px rgba(var(--brand-rgb),.4);} }
 
   /* ===== NU card (two-zone hero + footer) ===== */
   .grid.nu-grid{grid-template-columns:repeat(3,1fr); gap:16px;}
@@ -538,7 +538,7 @@
   @media(hover:hover){ .lrow:hover{background-color:rgba(255,255,255,.025);} .lrow:hover::before{height:68%;} .lrow:hover .lrow-now{color:#fff;} .lrow:hover .pc-arrow{transform:translateX(3px);} }
   .lrow.disabled{opacity:.4; cursor:default;}
   .lrow.disabled .lrow-t::before{background:#3A4A58;}
-  @media(hover:hover){ .lrow:hover .lrow-cta{background:var(--brand); color:#fff;} }
+  @media(hover:hover){ .lrow:hover .lrow-cta{background:var(--brand); color:#0A1F10;} }
   .lrow-cta:active{transform:scale(.96);}
   /* rows always visible (no opacity-0 entrance — was hiding SKUs under motion throttling) */
   /* hairline before the price cluster */
@@ -552,11 +552,11 @@
   .lrow-t::before{content:""; width:3px; height:15px; background:var(--brand); transform:skewX(-13deg); flex:0 0 auto;}
   .lrow-tag{font-family:"Oswald",sans-serif; font-size:10px; font-weight:600; letter-spacing:.09em; text-transform:uppercase; padding:4px 9px 3px;
     clip-path:polygon(6px 0,100% 0,100% 100%,0 100%,0 6px); box-shadow:none !important;}
-  .lrow-tag.pc-tag-hot{background:var(--brand); color:#ECE8E1;}
+  .lrow-tag.pc-tag-hot{background:var(--brand); color:#0A1F10;}
   .lrow-tag.pc-tag-best{background:#ECE8E1; color:#0F1923;}
   .lrow-meta{display:flex; align-items:center; gap:7px; flex-wrap:wrap; font-size:12px; color:#5C6E7E; margin-top:5px; text-transform:uppercase; letter-spacing:.04em;}
   .lrow-deal{display:flex; flex-direction:column; align-items:flex-end; gap:5px; flex:0 0 auto;}
-  .lrow-badge{font-family:"Oswald",sans-serif; font-size:11px; font-weight:600; letter-spacing:.02em; color:#ECE8E1; background:var(--brand); padding:2px 8px 1px;
+  .lrow-badge{font-family:"Oswald",sans-serif; font-size:11px; font-weight:600; letter-spacing:.02em; color:#0A1F10; background:var(--brand); padding:2px 8px 1px;
     clip-path:polygon(5px 0,100% 0,100% 100%,0 100%,0 5px);}
   .lrow-deal .save{font-size:11px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:#7E8E9C;}
   .lrow-price{display:flex; flex-direction:column; align-items:flex-end; min-width:104px; flex:0 0 auto;}
@@ -566,7 +566,7 @@
   .lrow-cta{flex:0 0 auto; padding:9px 0 8px; border:1.5px solid var(--brand); background:transparent; color:#ECE8E1;
     font-family:"Oswald",sans-serif; font-weight:600; font-size:12px; letter-spacing:.08em; text-transform:uppercase; display:flex; align-items:center; gap:6px; white-space:nowrap;
     clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%); transition:background-color .14s var(--ease-out), color .14s var(--ease-out);}
-  @media(hover:hover){ .lrow:hover .lrow-cta{background:var(--brand); color:#fff;} }
+  @media(hover:hover){ .lrow:hover .lrow-cta{background:var(--brand); color:#0A1F10;} }
   .lrow .pc-arrow{display:inline-block; transition:transform .18s var(--ease-out);}
   @media(max-width:760px){ .lrow{flex-wrap:wrap; gap:12px;} .lrow-main{flex-basis:55%;} .lrow-price{min-width:0;} .lrow-cta{flex-basis:100%; justify-content:center;} }
 
@@ -652,11 +652,11 @@
   .cshow-cover::after{content:""; position:absolute; inset:0; background:
     repeating-linear-gradient(45deg, rgba(255,255,255,.022) 0 1px, transparent 1px 9px);}
   .cshow-id{display:flex; gap:16px; align-items:flex-start; padding:0 18px 16px; margin-top:-36px; position:relative;}
-  .cshow-av{width:84px; height:84px; border-radius:50%; border:3px solid var(--surface); background:linear-gradient(135deg,var(--brand),#5e3806);
+  .cshow-av{width:84px; height:84px; border-radius:50%; border:3px solid var(--surface); background:linear-gradient(135deg,var(--brand),#0E3B1F);
     color:#fff; font-size:34px; font-weight:800; text-align:center; display:flex; align-items:center; justify-content:center; flex:0 0 auto;}
   .cshow-meta{flex:1; padding-top:40px;}
   .cshow-name{font-size:16px; font-weight:700; color:var(--ink); display:flex; align-items:center; gap:6px;}
-  .cshow-verif{width:16px; height:16px; border-radius:50%; background:var(--brand); color:#fff; font-size:9px; display:inline-flex; align-items:center; justify-content:center;}
+  .cshow-verif{width:16px; height:16px; border-radius:50%; background:var(--brand); color:#0A1F10; font-size:9px; display:inline-flex; align-items:center; justify-content:center;}
   .cshow-socials{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;}
   .soc{display:inline-flex; align-items:center; gap:7px; font-size:12px; border:1px solid var(--line); background:var(--surface2); padding:6px 12px; border-radius:4px; color:var(--mut); cursor:pointer;}
   .soc .soc-dot{width:8px; height:8px; border-radius:50%; background:var(--sc); box-shadow:0 0 7px var(--sc);}
@@ -753,12 +753,12 @@
   .offer-timer .ot-x:hover{color:#fff;}
 
   /* sign in + google mock */
-  .signin{border:1px solid var(--brand); background:var(--brand); color:#1a1308; padding:10px 22px; font-size:13px; cursor:pointer; flex:0 0 auto; border-radius:8px; font-weight:600;}
+  .signin{border:1px solid var(--brand); background:var(--brand); color:#0A1F10; padding:10px 22px; font-size:13px; cursor:pointer; flex:0 0 auto; border-radius:8px; font-weight:600;}
   .signin:hover{filter:brightness(1.08);}
   .usermenu{position:relative; display:none; flex:0 0 auto;}
   .usermenu.on{display:block;}
   .userchip{display:flex; align-items:center; gap:8px; border:1px solid var(--line); padding:5px 10px 5px 6px; font-size:12px; cursor:pointer; user-select:none;}
-  .userchip .av{width:24px; height:24px; border-radius:50%; background:var(--brand); display:flex; align-items:center; justify-content:center; color:#fff; font-size:11px; font-weight:700; flex:0 0 auto;}
+  .userchip .av{width:24px; height:24px; border-radius:50%; background:var(--brand); display:flex; align-items:center; justify-content:center; color:#0A1F10; font-size:11px; font-weight:700; flex:0 0 auto;}
   .um-dd{display:none; position:absolute; right:0; top:calc(100% + 6px); width:170px; z-index:95;
     background:var(--surface); border:1px solid var(--line); box-shadow:0 6px 18px rgba(0,0,0,.14);}
   .usermenu.open .um-dd{display:block;}
@@ -860,7 +860,7 @@
   .tick-footer{display:flex; justify-content:flex-end; align-items:center; gap:12px; margin-top:4px; padding-top:16px; border-top:1px solid var(--line);}
   .tick-cancel{background:transparent; border:none; color:var(--mut); font-size:14px; font-weight:600; cursor:pointer; padding:10px 16px; border-radius:8px; transition:color .12s;}
   .tick-cancel:hover{color:var(--ink);}
-  .tick-submit{background:var(--brand); border:none; color:#1a1308; font-size:14px; font-weight:700; cursor:pointer; padding:12px 24px; border-radius:10px; transition:filter .15s;}
+  .tick-submit{background:var(--brand); border:none; color:#0A1F10; font-size:14px; font-weight:700; cursor:pointer; padding:12px 24px; border-radius:10px; transition:filter .15s;}
   .tick-submit:hover{filter:brightness(1.1);}
   .tick-submit:disabled{opacity:.5; cursor:not-allowed; filter:none;}
   .tick-success{text-align:center; padding:20px 0 8px; display:flex; flex-direction:column; align-items:center; gap:12px;}
@@ -892,7 +892,7 @@
   .co-head .co-x:hover{color:#fff;}
   .co-body{padding:18px; display:flex; flex-direction:column; gap:12px;}
   .co-summary{border:1px solid var(--line); border-radius:5px; background:var(--surface2); padding:14px; display:flex; gap:12px; align-items:center;}
-  .co-summary .art{width:48px; height:48px; background:linear-gradient(135deg,var(--brand),#5e3806); color:#aab; font-size:8px; border-radius:3px; display:flex; align-items:center; justify-content:center; flex:0 0 auto;}
+  .co-summary .art{width:48px; height:48px; background:linear-gradient(135deg,var(--brand),#0E3B1F); color:#aab; font-size:8px; border-radius:3px; display:flex; align-items:center; justify-content:center; flex:0 0 auto;}
   .co-summary .meta{flex:1; min-width:0;}
   .co-summary .t{font-weight:600; font-size:13px;}
   .co-summary .s{font-size:11px; color:var(--mut);}
@@ -900,7 +900,7 @@
   .co-line{display:flex; justify-content:space-between; font-size:13px; color:var(--mut);}
   .co-total{display:flex; justify-content:space-between; align-items:baseline; font-weight:800; font-size:18px; letter-spacing:-.02em; color:#fff; border-top:1px solid var(--line); padding-top:12px; margin-top:6px;}
   .co-signed{display:flex; align-items:center; gap:8px; font-size:12px; color:var(--mut); background:var(--surface2); border:1px solid var(--line); border-radius:4px; padding:9px 11px;}
-  .co-signed .av{width:22px; height:22px; border-radius:50%; background:var(--brand); flex:0 0 auto; display:flex; align-items:center; justify-content:center; color:#fff; font-size:10px; font-weight:700;}
+  .co-signed .av{width:22px; height:22px; border-radius:50%; background:var(--brand); flex:0 0 auto; display:flex; align-items:center; justify-content:center; color:#0A1F10; font-size:10px; font-weight:700;}
   .co-foot{padding:16px 18px; border-top:1px solid var(--line);}
   .co-warn{background:#3a2a1a; color:#ffd9b0; border:1px solid #7a5a30; font-size:12px; line-height:1.45; padding:10px 12px; border-radius:3px;}
 
@@ -1009,7 +1009,7 @@
     padding:9px 14px; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--mut); z-index:1;}
   .sdd-row{display:flex; align-items:center; gap:12px; padding:11px 14px; border-bottom:1px solid #1c2128; cursor:pointer; transition:background-color .12s var(--ease-out);}
   .sdd-row:hover{background:rgba(var(--brand-rgb),.08);}
-  .sdd-logo{width:34px; height:34px; border-radius:4px; background:#D98A2B; color:#fff; font-weight:800; font-size:14px;
+  .sdd-logo{width:34px; height:34px; border-radius:4px; background:var(--brand); color:#0A1F10; font-weight:800; font-size:14px;
     display:flex; align-items:center; justify-content:center; flex:0 0 auto;}
   .sdd-main{flex:1; min-width:0;}
   .sdd-title{font-size:13px; font-weight:600; color:var(--ink);}
@@ -1337,8 +1337,8 @@
 
     <!-- LEFT: brand -->
     <div class="sk-nav-brand kbtn" id="navLogo" role="button" tabindex="0" style="cursor:pointer;">
-      <span class="sk-nav-avatar"><img src="assets/horcus-avatar.jpg" alt="Horcus"></span>
-      <span class="sk-nav-name">Horcus's Store</span>
+      <span class="sk-nav-avatar"><img src="assets/fyrr-avatar.jpg" alt="Fyrr"></span>
+      <span class="sk-nav-name">Fyrr's Store</span>
       <span class="sk-nav-check"><svg viewBox="0 0 22 22" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11 1.5 13.18 3.6l3-.52 1.04 2.88 2.88 1.04-.52 3L21.5 11l-1.92 2.08.52 3-2.88 1.04-1.04 2.88-3-.52L11 21.5l-2.18-2.02-3 .52-1.04-2.88-2.88-1.04.52-3L.5 11l1.92-2.08-.52-3 2.88-1.04L5.82 2l3 .52Z" fill="#8a5a10"/><path d="M7.5 11.5l2.5 2.5 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       <span class="sk-nav-divider">|</span>
       <span class="sk-nav-powered">Powered by <strong>Athena Gaming</strong></span>
@@ -1423,9 +1423,9 @@
     <!-- brand / summary panel -->
     <div class="rzp-left">
       <div class="rzp-brand">
-        <span class="lg"><img src="assets/horcus-avatar.jpg" alt=""></span>
+        <span class="lg"><img src="assets/fyrr-avatar.jpg" alt=""></span>
         <div>
-          <div class="rzp-bn">Horcus</div>
+          <div class="rzp-bn">Fyrr</div>
           <div class="rzp-trust"><svg viewBox="0 0 24 24" fill="#22c55e" width="14" height="14"><path d="M12 2 4 5v6c0 5 3.4 7.7 8 9 4.6-1.3 8-4 8-9V5l-8-3z"/></svg> Razorpay Trusted Business</div>
         </div>
       </div>
@@ -1743,9 +1743,9 @@
   </div>
 </div>
 
-<!-- Horcus hero banner — full bleed, outside screen container -->
+<!-- Fyrr hero banner — full bleed, outside screen container -->
 <div class="sk-hero" id="skHeroBanner">
-  <img class="sk-hero-img" src="assets/horcus-hero-v2.png" alt="Welcome to Horcus's Store">
+  <img class="sk-hero-img" src="assets/fyrr-hero.svg" alt="Welcome to Fyrr's Store">
 </div>
 
 <!-- ============ 1. HOME / STOREFRONT ============ -->
@@ -1822,9 +1822,9 @@
 
           <!-- showcase grid -->
           <div class="cshow-grid">
-            <div class="cshow-tile"><div class="thumb" style="background:linear-gradient(150deg,var(--brand),#5e3806);"><span class="tile-live">● LIVE</span></div><div class="tile-t">Ranked grind to Radiant</div><div class="tile-m">3.2k watching</div></div>
-            <div class="cshow-tile"><div class="thumb" style="background:linear-gradient(150deg,#D98A2B,#5e3806);"><span class="tile-dur">12:04</span></div><div class="tile-t">Best agents for every map</div><div class="tile-m">142k views</div></div>
-            <div class="cshow-tile"><div class="thumb" style="background:linear-gradient(150deg,#E6A93C,#7a4a08);"><span class="tile-dur">0:48</span></div><div class="tile-t">Insane 1v5 clutch</div><div class="tile-m">980k views</div></div>
+            <div class="cshow-tile"><div class="thumb" style="background:linear-gradient(150deg,var(--brand),#0E3B1F);"><span class="tile-live">● LIVE</span></div><div class="tile-t">Ranked grind to Radiant</div><div class="tile-m">3.2k watching</div></div>
+            <div class="cshow-tile"><div class="thumb" style="background:linear-gradient(150deg,#3BC46E,#0E3B1F);"><span class="tile-dur">12:04</span></div><div class="tile-t">Best agents for every map</div><div class="tile-m">142k views</div></div>
+            <div class="cshow-tile"><div class="thumb" style="background:linear-gradient(150deg,#74F994,#14522B);"><span class="tile-dur">0:48</span></div><div class="tile-t">Insane 1v5 clutch</div><div class="tile-m">980k views</div></div>
             <div class="cshow-tile"><div class="thumb" style="background:linear-gradient(150deg,#1db954,#0a5c2a);"><span class="tile-tag">MERCH</span></div><div class="tile-t">Signature hoodie drop</div><div class="tile-m">From €45</div></div>
           </div>
         </div>
@@ -1833,7 +1833,7 @@
 
       <!-- ===== CREATOR CONTENT ===== -->
       <div class="sec">
-        <div class="sec-over">Horcus</div>
+        <div class="sec-over">Fyrr</div>
         <div class="sec-h">Streams &amp; Videos</div>
         <div class="sec-sub">Watch before you buy — or just hang out.</div>
         <div class="creator-grid">
@@ -1846,7 +1846,7 @@
             <div class="cr-info">
               <span class="cr-platform cr-twitch"><svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg> Twitch</span>
               <div class="cr-title">Radiant Rankeds &middot; live !giveaway</div>
-              <div class="cr-meta">twitch.tv/horcus</div>
+              <div class="cr-meta">twitch.tv/fyrr</div>
             </div>
           </a>
           <a class="cr-card" href="https://www.twitch.tv/videos/2804334173" target="_blank">
@@ -1858,7 +1858,7 @@
             <div class="cr-info">
               <span class="cr-platform cr-twitch"><svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg> Twitch</span>
               <div class="cr-title">New Season Rankeds &middot; !giveaway</div>
-              <div class="cr-meta">twitch.tv/horcus</div>
+              <div class="cr-meta">twitch.tv/fyrr</div>
             </div>
           </a>
           <a class="cr-card" href="https://www.youtube.com/watch?v=_-WE0NbOa8U" target="_blank">
@@ -1869,7 +1869,7 @@
             <div class="cr-info">
               <span class="cr-platform cr-yt"><svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> YouTube</span>
               <div class="cr-title">RIOT infiltró un CHEATER en Radiant…</div>
-              <div class="cr-meta">youtube.com/@horcus</div>
+              <div class="cr-meta">youtube.com/@fyrr</div>
             </div>
           </a>
           <a class="cr-card" href="https://www.youtube.com/watch?v=TP69EK5Xgzs" target="_blank">
@@ -1880,17 +1880,17 @@
             <div class="cr-info">
               <span class="cr-platform cr-yt"><svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> YouTube</span>
               <div class="cr-title">Valorant pero cada kill empeora la mira</div>
-              <div class="cr-meta">youtube.com/@horcus</div>
+              <div class="cr-meta">youtube.com/@fyrr</div>
             </div>
           </a>
         </div>
         <div class="cr-socials">
-          <a class="cr-soc cr-soc-twitch" href="https://www.twitch.tv/horcus" target="_blank" title="Twitch" aria-label="Follow on Twitch"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg><b>Twitch</b></a>
-          <a class="cr-soc cr-soc-yt" href="https://www.youtube.com/@horcus" target="_blank" title="YouTube" aria-label="Subscribe on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" width="19" height="19"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><b>YouTube</b></a>
-          <a class="cr-soc cr-soc-discord" href="https://discord.gg/horcus" target="_blank" title="Discord" aria-label="Join the Discord"><svg viewBox="0 0 24 24" fill="currentColor" width="19" height="19"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.291.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><b>Discord</b></a>
-          <a class="cr-soc cr-soc-x" href="https://x.com/horcus" target="_blank" title="X" aria-label="Follow on X"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><b>X</b></a>
-          <a class="cr-soc cr-soc-ig" href="https://instagram.com/horcus" target="_blank" title="Instagram" aria-label="Follow on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12s.014 3.668.072 4.948c.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24s3.668-.014 4.948-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg><b>Instagram</b></a>
-          <a class="cr-soc cr-soc-tt" href="https://tiktok.com/@horcus" target="_blank" title="TikTok" aria-label="Follow on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><b>TikTok</b></a>
+          <a class="cr-soc cr-soc-twitch" href="https://www.twitch.tv/fyrr" target="_blank" title="Twitch" aria-label="Follow on Twitch"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg><b>Twitch</b></a>
+          <a class="cr-soc cr-soc-yt" href="https://www.youtube.com/@fyrr" target="_blank" title="YouTube" aria-label="Subscribe on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" width="19" height="19"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><b>YouTube</b></a>
+          <a class="cr-soc cr-soc-discord" href="https://discord.gg/fyrr" target="_blank" title="Discord" aria-label="Join the Discord"><svg viewBox="0 0 24 24" fill="currentColor" width="19" height="19"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.291.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><b>Discord</b></a>
+          <a class="cr-soc cr-soc-x" href="https://x.com/fyrr" target="_blank" title="X" aria-label="Follow on X"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><b>X</b></a>
+          <a class="cr-soc cr-soc-ig" href="https://instagram.com/fyrr" target="_blank" title="Instagram" aria-label="Follow on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12s.014 3.668.072 4.948c.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24s3.668-.014 4.948-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg><b>Instagram</b></a>
+          <a class="cr-soc cr-soc-tt" href="https://tiktok.com/@fyrr" target="_blank" title="TikTok" aria-label="Follow on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><b>TikTok</b></a>
         </div>
       </div>
 
@@ -1901,10 +1901,10 @@
         <div class="sec-sub">Every skin here was bought with the same discounted VP you get in this store.</div>
         <div class="inv-wrap">
           <div class="inv-frame">
-            <img src="assets/my-inventory.png" alt="Horcus's Valorant weapon skin collection">
+            <img src="assets/my-inventory.png" alt="Fyrr's Valorant weapon skin collection">
           </div>
           <div class="inv-cap">
-            <div class="inv-cap-t"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3l8 9-8 9h4l8-9-8-9z"/></svg>Horcus's collection</div>
+            <div class="inv-cap-t"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3l8 9-8 9h4l8-9-8-9z"/></svg>Fyrr's collection</div>
             <div class="inv-chips">
               <span class="inv-chip"><span class="dot"></span><b>50,000</b> VP banked</span>
               <span class="inv-chip"><span class="dot"></span><b>49,190</b> Radianite</span>
@@ -1936,12 +1936,12 @@
           <div class="review">
             <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
             <p class="rtext">"Code hit my inbox before I'd closed the tab. Saved a few euros too, won't buy VP anywhere else now."</p>
-            <div class="who"><span class="av" style="background:#E6A93C;">L</span><div><div class="who-n">Liam R.</div><div class="who-m">Verified buyer</div></div></div>
+            <div class="who"><span class="av" style="background:#2FA45E;">L</span><div><div class="who-n">Liam R.</div><div class="who-m">Verified buyer</div></div></div>
           </div>
           <div class="review">
             <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
             <p class="rtext">"Nervous about region cards, but the eligibility note made it obvious. Picked Global, worked first try."</p>
-            <div class="who"><span class="av" style="background:#D98A2B;">A</span><div><div class="who-n">Aanya S.</div><div class="who-m">Verified buyer</div></div></div>
+            <div class="who"><span class="av" style="background:#23824A;">A</span><div><div class="who-n">Aanya S.</div><div class="who-m">Verified buyer</div></div></div>
           </div>
           <div class="review">
             <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
@@ -1979,15 +1979,15 @@
       <div class="site-footer">
         <div class="ft-top">
           <div class="ft-brand">
-            <div class="logo"><span class="mark"><img src="assets/horcus-avatar.jpg" alt=""></span>Horcus</div>
+            <div class="logo"><span class="mark"><img src="assets/fyrr-avatar.jpg" alt=""></span>Fyrr</div>
             <p class="ft-tag">Official gift cards and game top-ups, delivered in seconds. Built by gamers, priced for everyone.</p>
           </div>
           <div class="ft-col"><h4>Shop</h4><a data-sku="Steam Wallet">Steam Wallet</a><a data-sku="Valorant">Valorant</a><a data-sku="Xbox">Xbox</a><a data-sku="Roblox">Roblox</a><a data-sku="Minecraft">Minecraft</a><a data-sku="Robux">Robux</a></div>
           <div class="ft-col"><h4>Support</h4><a data-ft="support">24/7 Support</a><a data-ft="orders">Track an order</a></div>
         </div>
-        <div class="ft-word">HORCUS</div>
+        <div class="ft-word">FYRR</div>
         <div class="ft-bottom">
-          <span>© 2026 Horcus. All rights reserved.</span>
+          <span>© 2026 Fyrr. All rights reserved.</span>
           <a class="ft-email" href="mailto:hi@athenagaming.gg">hi@athenagaming.gg</a>
           <div class="ft-pay"><span>VISA</span><span>MASTERCARD</span><span>PAYPAL</span><span>APPLE PAY</span></div>
         </div>
@@ -2083,8 +2083,8 @@
         <div class="sec-sub">4.9 / 5 · 8,400+ buyers</div>
         <div class="reviews">
           <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">"Cheapest VP I've found and it actually arrives instantly. Bought three times now."</p><div class="who"><span class="av" style="background:#ff4655;">J</span><div><div class="who-n">Jordan K.</div><div class="who-m">Verified buyer</div></div></div></div>
-          <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">"Region eligibility was crystal clear, no guesswork. Code worked on my EU account right away."</p><div class="who"><span class="av" style="background:#D98A2B;">P</span><div><div class="who-n">Priya N.</div><div class="who-m">Verified buyer</div></div></div></div>
-          <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">"Checkout took ten seconds with Google sign-in. Smoothest top-up I've used."</p><div class="who"><span class="av" style="background:#E6A93C;">D</span><div><div class="who-n">Deniz A.</div><div class="who-m">Verified buyer</div></div></div></div>
+          <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">"Region eligibility was crystal clear, no guesswork. Code worked on my EU account right away."</p><div class="who"><span class="av" style="background:#23824A;">P</span><div><div class="who-n">Priya N.</div><div class="who-m">Verified buyer</div></div></div></div>
+          <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="rtext">"Checkout took ten seconds with Google sign-in. Smoothest top-up I've used."</p><div class="who"><span class="av" style="background:#2FA45E;">D</span><div><div class="who-n">Deniz A.</div><div class="who-m">Verified buyer</div></div></div></div>
         </div>
       </div>
 
@@ -2098,14 +2098,14 @@
       <div class="site-footer">
         <div class="ft-top">
           <div class="ft-brand">
-            <div class="logo"><span class="mark"><img src="assets/horcus-avatar.jpg" alt=""></span>Horcus</div>
+            <div class="logo"><span class="mark"><img src="assets/fyrr-avatar.jpg" alt=""></span>Fyrr</div>
             <p class="ft-tag">Official gift cards and game top-ups, delivered in seconds. Built by gamers, priced for everyone.</p>
           </div>
           <div class="ft-col"><h4>Shop</h4><a data-sku="Steam Wallet">Steam Wallet</a><a data-sku="Valorant">Valorant</a><a data-sku="Xbox">Xbox</a><a data-sku="Roblox">Roblox</a><a data-sku="Minecraft">Minecraft</a><a data-sku="Robux">Robux</a></div>
           <div class="ft-col"><h4>Support</h4><a data-ft="support">24/7 Support</a><a data-ft="orders">Track an order</a></div>
         </div>
         <div class="ft-bottom">
-          <span>© 2026 Horcus. All rights reserved.</span>
+          <span>© 2026 Fyrr. All rights reserved.</span>
           <div class="ft-pay"><span>VISA</span><span>MASTERCARD</span><span>PAYPAL</span><span>APPLE PAY</span></div>
         </div>
       </div>
@@ -3021,7 +3021,7 @@
     document.getElementById('confirmAmountPaid').textContent = '€'+(o.price*n).toFixed(2);
     document.getElementById('confirmOrderId').textContent = orderId.slice(0,26)+'...';
     // item row
-    var itemName = (o.title || 'Horcus Gift Card');
+    var itemName = (o.title || 'Fyrr Gift Card');
     var itemDesc = itemName+' '+o.vp+' × '+n;
     document.getElementById('confirmItems').innerHTML =
       '<div class="cf-item">'+
